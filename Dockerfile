@@ -1,6 +1,6 @@
 FROM docker.io/miniflux/miniflux:2.3.5@sha256:8fd6c3c434ecc3d4083306f83e03c0bb74c632e0f8378da5ead7e1773b0b89c9 AS miniflux
 
-FROM alpine:3.20
+FROM alpine:3.24
 
 RUN apk add --no-cache \
     bash \
